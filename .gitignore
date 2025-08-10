@@ -1,0 +1,22 @@
+# Файлы окружения
+.env
+
+# Учетные данные и ключи
+creds/
+
+# Виртуальное окружение Python
+.venv/
+
+# Файлы Jupyter Notebook
+.ipynb_checkpoints/
+
+.vscode/
+
+old/
+files_to_process.json
+Pipfile
+Pipfile.lock
+@GEMINI.md
+GEMINI.md
+
+
